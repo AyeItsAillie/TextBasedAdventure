@@ -1,8 +1,9 @@
-import time
+
 hasPhone = False
 route = "none"
 phoneMelted = False
 
+#change test
 
 playerName = input("Enter your name: ")
 playerName
