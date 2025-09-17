@@ -8,6 +8,7 @@ phoneMelted = False
 playerName = input("Enter your name: ")
 playerName
 print("Hello " + playerName + ". You are about to have an amazing adventure!" )
+input("Press enter to continue.")
 
 print("*BANG* You hear a loud noise and jolt awake, and see something fly by your window. You check your phone and see that its 2:31am.")
 
@@ -68,7 +69,7 @@ def choice_two():
              for y in friendNames:
                 
                 print(x, y)
-        print ("They all come over and send the metor back to space. You win!")
+                print ("They all come over and send the metor back to space. You win!")
 
     elif choice == "touch": 
         print("You touch the meteor and your body combusts into flames. But strangely, it doesn’t hurt… You flex your arm and fire shoots out of your hand! You must have super powers now??")
@@ -114,14 +115,14 @@ def villan_route_one():
     global route
     global phoneMelted
 
-    print("youre on villan route")
+    
 
 def hero_route_one():
     global hasPhone
     global route
     global phoneMelted
 
-    print("youre on hero route")
+
 
 
 
@@ -163,11 +164,12 @@ if playerName == "debug":
       #2c
        break
 
-#2b i really dont know how to fit this into my game currently :( 
-number = 1
-while number < 6:
-  print(number)
-  number += 1
+if playerName == "debug":
+    #2b i really dont know how to fit this into my game currently :( 
+    number = 1
+    while number < 6:
+      print(number)
+    number += 1
 
  
 my_temp_function(playerName)
