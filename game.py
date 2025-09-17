@@ -145,19 +145,24 @@ if route == "superhero":
     hero_route_one()
 
 
-testVar = "empty"
-#2a
-#for testing
-endVariables = [playerName, hasPhone, phoneMelted, route, testVar]
-for x in endVariables:
-  print(x)
-  if x == phoneMelted:
+
+
+
+if playerName == "debug":
+    global testVar
+    testVar = "empty"
+    #2a
+    #for testing
+    endVariables = [playerName, hasPhone, phoneMelted, route, testVar]
+    for x in endVariables:
+      print(x)
+      if x == phoneMelted:
       #2d
-      continue
-  print("message test")
-  if x == route:
+        continue
+      print("message test")
+      if x == route:
       #2c
-      break
+       break
 
 #2b i really dont know how to fit this into my game currently :( 
 number = 1
@@ -165,7 +170,7 @@ while number < 6:
   print(number)
   number += 1
 
-        
+ 
 my_temp_function(playerName)
 my_temp_function_two(playerName, route)
 
