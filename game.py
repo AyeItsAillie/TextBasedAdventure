@@ -17,9 +17,8 @@ def my_temp_function(fname):
   print(fname + " was your player name.")
 
 #3c
-def my_temp_function_two(fname, froute):
+def run_summery(fname, froute):
   print(fname + " was your player name. " + froute + " was your route.")
-
 
 
 
@@ -172,7 +171,7 @@ while number < 6:
 
  
 my_temp_function(playerName)
-my_temp_function_two(playerName, route)
+run_summery(playerName, route)
 
 
 
