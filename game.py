@@ -2,7 +2,7 @@ import time
 hasPhone = False
 route = "none"
 phoneMelted = False
-
+ending = "none"
 
 
 playerName = input("Enter your name: ")
@@ -39,7 +39,7 @@ def choice_one():
             print("You already have your phone!")
             choice_one()
     elif choice == "go outside": 
-        print("You head outside.")
+        print("You head downstairs and go outside.")
         pass
     elif choice != "grab phone" :
         print ("Invalid input.")
@@ -101,11 +101,16 @@ def super_route_one():
                 super_route_one()
     elif choice == "rob bank":
         route = "supervillan"
-    elif choice == "go find help":
+    elif choice == "find help":
+        print("Unsure where to go in this situation, you run to the police station for help. " \
+        "You walk through the open door and explain your situation")
+        print("'Ah.. Nathan come over here' The man you were talking to says")
+        print("You see who you presume to be Nathan walk over to you.")
+        
         route = "superhero"
-    elif choice != "rob bank" or "go find help" or "phone" :
+    elif choice != "rob bank" or "find help" or "phone" :
         print ("Invalid input.")
-        print ("Your options are 'phone' or 'rob bank' or 'go find help'.")
+        print ("Your options are 'phone' or 'rob bank' or 'find help'.")
         super_route_one()
         
 
@@ -115,14 +120,36 @@ def villan_route_one():
     global route
     global phoneMelted
 
+    print("You head over to the nearest bank. You decide to just walk because you think it might be too dangerous to drive, " \
+    "luckily you live within walking distance so within 5 minutes you arrive.")
+
     
 
 def hero_route_one():
     global hasPhone
     global route
     global phoneMelted
+    global ending
 
+    print("'Follow me.' He says and motions for you to follow.")
+    choice = input("What do you do?").lower()
+    if choice == "follow":
+        print("You decide to follow Nathan")
+        pass
+    elif choice == "leave":
+        print("You turn around to leave, changing your mind, but as you walk out the door you hear someone yell 'Threat is leaving the building, Subdue them.' Thats the last thing you hear as you feel a sharp pain in your neck and your vision goes black.")
+        ending == "subdued"
+    elif choice == "look around":
+        print("You take a look around and notice that theres a few officers standing at the sides of the room with their hands on their holsters looking at you"".")
+        hero_route_one()
+    elif choice != "follow" or "leave" or "look around" :
+        print("Invalid Input")
+        print("Your options are 'look around', 'follow' or 'leave'")
+        hero_route_one()
+     
 
+def hero_route_two():
+    print("")
 
 
 
@@ -143,7 +170,10 @@ if route == "supervillan":
 
 if route == "superhero":
     hero_route_one()
-
+    if ending == "subdued":
+        print("You have been subduded. Game over.")
+        quit
+    hero_route_two()
 
 
 
